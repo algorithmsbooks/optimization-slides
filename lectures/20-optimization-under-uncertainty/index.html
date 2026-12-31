@@ -112,6 +112,7 @@ a{color:#80b9ff}a:hover{color:#fff}
 <div  style="position:absolute;left:960px;top:130px;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;font-family:'Gill Sans','Gill Sans MT',Cabin,sans-serif;color:#fff;font-size:40px;line-height:1.3;letter-spacing:.25em;text-transform:uppercase;">Summary</div><ol style="position:absolute;left:960px;top:590px;transform:translate(-50%,-50%);margin:0;padding:0 0 0 1.2em;display:flex;flex-direction:column;gap:56px;text-align:left;font-family:Palatino,'Palatino Linotype','Book Antiqua','URW Palladio L',P052,serif;font-size:38px;line-height:1.3;color:#9aa0a8"><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">We choose <span data-tex-done=""><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4444em;"></span><span class="mord mathbf" style="color:#ffd166;">x</span></span></span></span></span>, but we do not control <span data-tex-done=""><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4444em;"></span><span class="mord mathbf" style="color:#c3b8ff;">z</span></span></span></span></span>. The best plan can be a bad product.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">Minimax</i>: if we know only a set, prepare for the worst case.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">Information gap</i>: find the design that survives the largest set.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">The <i style="color:#80b9ff">average</i> mixes a design with its neighbors, so narrow valleys disappear.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">A small <i style="color:#80b9ff">variance</i> means robust. Average and variance are two goals.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">Statistical feasibility</i>: keep a distance from the edge.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">VaR</i> tells us where the bad part begins, and <i style="color:#80b9ff">CVaR</i> how bad it is.</span></li></ol>
 </section>
 </deck-stage>
+<script src="../../shared/print.js"></script>
 <script src="deck-stage.js"></script>
 <script>
 {
@@ -573,7 +574,7 @@ class Component extends DCLogic {
   renderVals() { return {}; }
 }
 
-new Component().componentDidMount();
+window.deckLogic = new Component(); window.deckLogic.componentDidMount();
 }
 </script>
 <script src="../../shared/deck-ink.js"></script>

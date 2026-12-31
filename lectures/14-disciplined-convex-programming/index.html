@@ -143,6 +143,7 @@ solve!(problem, SCS.Optimizer)</div><div data-b="2" data-enter="up" style="posit
 <div  style="position:absolute;left:960px;top:130px;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;font-family:'Gill Sans','Gill Sans MT',Cabin,sans-serif;color:#fff;font-size:40px;line-height:1.3;letter-spacing:.25em;text-transform:uppercase;">Summary</div><ol style="position:absolute;left:960px;top:590px;transform:translate(-50%,-50%);margin:0;padding:0 0 0 1.2em;display:flex;flex-direction:column;gap:40px;text-align:left;font-family:Palatino,'Palatino Linotype','Book Antiqua','URW Palladio L',P052,serif;font-size:40px;line-height:1.3;color:#9aa0a8"><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">A <i style="color:#80b9ff">convex program</i> has no local minima that are not global.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">Tests cannot prove that it is convex. <i style="color:#80b9ff">Building</i> it from known parts can.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">An <i style="color:#80b9ff">atom</i> has a known curvature, monotonicity, domain and range.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">Rules</i> for signs and compositions check the whole tree, from the leaves up.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">“No” means <i style="color:#80b9ff">“I do not know”</i>. Often, we can write it in a different way.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">New variables</i> take the atoms apart: linear objective, linear equations, small sets.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">An <i style="color:#80b9ff">epigraph</i> turns a corner into linear constraints.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">One <i style="color:#80b9ff">interior point method</i> solves them all, and it uses the zeros.</span></li></ol>
 </section>
 </deck-stage>
+<script src="../../shared/print.js"></script>
 <script src="deck-stage.js"></script>
 <script>
 {
@@ -711,7 +712,7 @@ class Component extends DCLogic {
   renderVals() { return {}; }
 }
 
-new Component().componentDidMount();
+window.deckLogic = new Component(); window.deckLogic.componentDidMount();
 }
 </script>
 <script src="../../shared/deck-ink.js"></script>

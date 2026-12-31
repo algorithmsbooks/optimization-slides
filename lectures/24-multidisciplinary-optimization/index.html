@@ -139,6 +139,7 @@ a{color:#80b9ff}a:hover{color:#fff}
 <div  style="position:absolute;left:960px;top:130px;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;font-family:'Gill Sans','Gill Sans MT',Cabin,sans-serif;color:#fff;font-size:40px;line-height:1.3;letter-spacing:.25em;text-transform:uppercase;">Summary</div><ol style="position:absolute;left:960px;top:590px;transform:translate(-50%,-50%);margin:0;padding:0 0 0 1.2em;display:flex;flex-direction:column;gap:40px;text-align:left;font-family:Palatino,'Palatino Linotype','Book Antiqua','URW Palladio L',P052,serif;font-size:38px;line-height:1.3;color:#9aa0a8"><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">Many teams design one product. Each team has its own <i style="color:#80b9ff">analysis</i>, and it needs answers from others.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">The teams have to <i style="color:#80b9ff">agree</i>: no analysis changes the sheet.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff">Without a cycle, sort the teams. With a cycle, repeat (<i style="color:#80b9ff">Gauss–Seidel</i>). The order matters.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">MDF</i>: the teams agree before every decision. Simple, but slow.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">Sequential</i>: every team follows its own goal. The result can miss the best design.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">IDF</i>: the optimizer guesses the answers, and the teams work at the same time.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">Collaborative optimization</i>: a target for all, and the teams optimize their local variables.</span></li><li style="padding-left:.35em;white-space:nowrap"><span style="color:#fff"><i style="color:#80b9ff">SAND</i>: the optimizer chooses everything. No analyses, only residuals.</span></li></ol>
 </section>
 </deck-stage>
+<script src="../../shared/print.js"></script>
 <script src="deck-stage.js"></script>
 <script>
 {
@@ -594,7 +595,7 @@ class Component extends DCLogic {
   renderVals() { return {}; }
 }
 
-new Component().componentDidMount();
+window.deckLogic = new Component(); window.deckLogic.componentDidMount();
 }
 </script>
 <script src="../../shared/deck-ink.js"></script>

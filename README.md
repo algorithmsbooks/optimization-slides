@@ -53,6 +53,7 @@ Chapter numbers follow the second edition of the book.
 | Present in full screen, and leave again | <kbd>P</kbd> |
 | Turn drawing on or off | <kbd>D</kbd> |
 | Turn the laser pointer on or off | <kbd>L</kbd> |
+| Print, or save as PDF | <kbd>Ctrl</kbd>+<kbd>P</kbd> (<kbd>⌘</kbd>+<kbd>P</kbd> on a Mac) |
 
 On a phone or tablet, tap the right or left side of a slide to move forward or back. On a computer, you can also click a
 slide in the strip on the left to jump to it.
@@ -68,8 +69,11 @@ your own browser, on that device. Nobody else sees them.
 **Linking to a slide.** The web address ends with the slide number, for example `#12`. Copy the address to send someone
 straight to that slide.
 
-**Saving as PDF.** Use your browser's Print command and choose "Save as PDF". Each slide becomes one page with all of
-its steps showing. A demo's plot is blank in the PDF unless you opened that slide first.
+**Printing and saving as PDF.** Move the mouse to the top of the window, and choose **Print** in the upper right corner. On a tablet, tap the top of the screen first.
+There are two versions: white for paper, and dark as on the screen. <kbd>Ctrl</kbd>+<kbd>P</kbd> prints the white one. Each
+slide becomes one page with all of its steps, including the answers to the "Your turn" slides, your drawings, and a finished
+run of each demo. Preparing the pages takes a few seconds. For a PDF, choose "Save as PDF" as the printer. If your browser
+adds a date and an address to each page, turn off "Headers and footers" in the print window.
 
 **Working offline.** Choose **Code → Download ZIP** at the top of this page, unzip the file, and open `index.html`.
 Without an internet connection, a few labels and toolbar icons may look different.
